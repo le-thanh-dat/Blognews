@@ -1,0 +1,204 @@
+@charset "UTF-8";
+/* ===== MAIN ===== */
+.main-content {
+    min-height: 600px;
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+/* CONTAINER CHIA 2 CỘT */
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 600px;
+}
+
+/* ===== CỘT TRÁI ===== */
+.left {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #000;
+}
+
+/* BOX CHUNG */
+.box {
+    background: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* PHẦN TRÊN */
+.top-left {
+    flex: 1;
+    border-bottom: 1px solid #000;
+}
+
+/* PHẦN DƯỚI */
+.bottom-left {
+    flex: 1;
+    background: #ddd;
+}
+
+/* ===== CỘT PHẢI ===== */
+.right {
+    width: 30%;
+    background: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* TITLE */
+h3 {
+    margin: 0;
+    font-size: 16px;
+}
+/* ===== CARD BÀI VIẾT CHÍNH ===== */
+.article-card {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.article-card img {
+    width: 260px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.article-info {
+    flex: 1;
+}
+
+.article-title {
+    margin: 0;
+    font-size: 18px;
+}
+
+.article-desc {
+    margin: 8px 0;
+    color: #555;
+    line-height: 1.4;
+}
+
+.article-meta {
+    font-size: 12px;
+    color: #888;
+}
+
+/* ===== SIDEBAR MINI CARD ===== */
+.article-mini {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.article-mini img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.mini-info h5 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.mini-info span {
+    font-size: 12px;
+    color: #777;
+}
+
+/* ===== BÀI VIẾT ĐỀ XUẤT ===== */
+.article-suggest {
+    display: flex;
+    gap: 15px;
+    background: #eee;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.article-suggest img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.suggest-info h4 {
+    margin: 0 0 8px;
+}
+.article-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.article-card:hover {
+    background: #f3f3f3;
+    cursor: pointer;
+}
+
+/* Ẩn tất cả bài */
+.article-item {
+    display: none;
+}
+
+/* Nút xem thêm */
+.load-more {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 25px;
+    border: 2px solid #000;
+    background: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.load-more:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* BÀI VIẾT MỚI NHẤT*/
+.sidebar-title{
+    font-size:18px;
+    font-weight:bold;
+    border-bottom:2px solid #ddd;
+    padding-bottom:8px;
+    margin-bottom:10px;
+}
+
+.latest-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.latest-item{
+    display:flex;
+    gap:10px;
+    text-decoration:none;
+    color:#000;
+}
+
+.latest-thumb{
+    width:80px;
+    height:60px;
+    object-fit:cover;
+}
+
+.latest-info{
+    flex:1;
+}
+
+.latest-title{
+    font-size:14px;
+    margin:0;
+}
+
+.latest-date{
+    font-size:12px;
+    color:#888;
+}
